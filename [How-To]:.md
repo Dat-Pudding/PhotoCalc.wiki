@@ -3,16 +3,19 @@ While I try to keep the installation processes as simple as possible it sometime
 
 ## Install on desktop computers
 ### Windows
+__________________________________
 [ Windows CLI ](#windows-cli)
 
 [ Windows GUI ](#windows-gui)
 
 ### Linux
+__________________________________
 [[ Linux CLI | #linux-cli ]]
 
 [[ Linux GUI | #linux-gui ]] 
 
 ### MacOS
+__________________________________
 [[ MacOS GUI | #macos-gui ]] 
 
 ## Install on mobile devices
