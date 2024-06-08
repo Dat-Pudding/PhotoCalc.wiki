@@ -5,7 +5,7 @@ While I try to keep the installation processes as simple as possible it sometime
 
 [ Windows GUI ](#how-to-install-the-windows-gui-version)
 
-## [[ Install on mobile devices | #install-on-mobile-devices#android ]]
+## [[ Install on mobile devices | #how-to-install-on-mobile-devices#android ]]
 [ Android ](#how-to-install-the-android-version)
 
 ### **[How to]:** install the Windows CLI version
