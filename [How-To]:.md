@@ -5,7 +5,7 @@ Here you can find out how to do x or y.
 While I try to keep the installation processes as simple as possible it sometimes may get a bit more involved than just executing the setup/installer.
 
 
-## On desktop devices
+## on desktop devices
 ### [ Windows ](#windows)
 [ Windows CLI ](#windows-cli)
 
@@ -26,7 +26,7 @@ While I try to keep the installation processes as simple as possible it sometime
 [[ MacOS GUI | #macos-gui ]]
 
 __________________________________
-## On mobile devices
+## on mobile devices
 > ***NOTE:** There is currently **only** the **Android** port available*
 
 #### [ Android ](#android)
