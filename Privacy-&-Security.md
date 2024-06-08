@@ -7,7 +7,7 @@ Besides that the only data any version of the app is meant to store persistently
 
 It doesn't need any additional permissions or elevated rights to do its job and is perfectly happy with staying in its own directory.
 
-**NO VERSION CONTAINS ANY CODE INTENDED TO EVEN ESTABLISH A NETWORK CONNECTION.**
+**NO VERSION CONTAINS ANY CODE INTENDED TO EVEN TRY TO ESTABLISH A NETWORK CONNECTION.**
 
 Your **saved profiles are strictly stored locally** in whatever is the "persistent directory" of the app on your device. 
 
