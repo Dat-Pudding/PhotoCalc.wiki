@@ -1,0 +1,1 @@
+If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#privacy]] for further information about what data the Android app gathers, which permissions it will ask for and how it uses both.
