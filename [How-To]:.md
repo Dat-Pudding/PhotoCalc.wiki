@@ -86,14 +86,6 @@ Therefore each gets an own unique guide on exactly that.
 
 
 ## the app on mobile devices
-
+### Mobile versions
 
 __________________________________
-
-
-
-
-## Mobile Devices
-[ Android ](#android)
-
-[ iOS ](#ios)
