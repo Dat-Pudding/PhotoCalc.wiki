@@ -6,18 +6,18 @@ _________________________________________
 # Table Of Contents
 ## [[ [How To]: | [How-To]:]]
 ### [[ Install on Windows | [How-To]:#windows ]]
-  - [[ Install Windows CLI | [How-To]:#windows-cli ]]
-  - [[ Install Windows GUI | [How-To]:#windows-gui ]]
+  - [[ Windows CLI | [How-To]:#windows-cli ]]
+  - [[ Windows GUI | [How-To]:#windows-gui ]]
 ### [[ Install on Linux | [How-To]:#linux]]
-  - [[ Install Linux CLI | [How-To]:#linux-cli ]]
-  - [[ Install Linux GUI | [How-To]:#linux-gui ]]
+  - [[ Linux CLI | [How-To]:#linux-cli ]]
+  - [[ Linux GUI | [How-To]:#linux-gui ]]
 ### [[ Install on MacOS | [How-To]:#macos]]
-  - [[ Install MacOS CLI | [How-To]:#macos-cli ]]
-  - [[ Install MacOS GUI | [How-To]:#macos-gui ]]
+  - [[ MacOS CLI | [How-To]:#macos-cli ]]
+  - [[ MacOS GUI | [How-To]:#macos-gui ]]
 
 ### [[ Install on mobile | [How-To]:#on-mobile-devices]]
-  - [[ Install Android | [How-To]:#android ]]
-  - [[ Install iOS | [How-To]:#ios ]]
+  - [[ Android | [How-To]:#android ]]
+  - [[ iOS | [How-To]:#ios ]]
 
 > ***NOTE:** This section is currently being actively worked at, please be patient*
 _________________________________________
