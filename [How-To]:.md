@@ -83,7 +83,7 @@ If you're worried about the safety and privacy your device and data, you can che
 [[ MacOS GUI | #macos-gui ]] 
 __________________________________
 
-## Install on mobile devices
+## Mobile Devices
 [ Android ](#android)
 
 [ iOS ](#ios)
