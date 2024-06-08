@@ -1,4 +1,6 @@
-Welcome to the PhotoCalc wiki, here is a quick overview of its content. Should it not answer your question feel free to open an issue with the tag `Question`.
+Welcome to the PhotoCalc wiki, here you can find a quick overview of its content. 
+
+Should you not find the answer to your question feel free to open an issue with the tag `Question`.
 _________________________________________
 
 # Table Of Contents
