@@ -2,7 +2,7 @@ Welcome to the PhotoCalc wiki!
 
 
 ### Table of Contents  
-[Headers](#headers)
+[[ Headera | Headers#Headers ]]
   - [Sub Headers](#sub-headers)
 
 [Emphasis](#emphasis)  
@@ -11,7 +11,7 @@ Welcome to the PhotoCalc wiki!
 ...snip...    
 
 
-<a name="headers"/>
+
 <a1 name="subheaders"/>
 <b Name="emphasis"/>
 
