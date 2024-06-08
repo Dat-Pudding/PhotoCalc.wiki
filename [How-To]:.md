@@ -17,15 +17,10 @@ Both work just like any setup:
 5. Click `[Finish]` when the setup is done
 6. **DONE**
 
-If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
-
 #### Windows GUI
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
-
-If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
-
 
 ### Linux
 > ***NOTE:** There is currently no linux port available*
@@ -34,14 +29,10 @@ Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 
-If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#linux ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
-
 #### Linux GUI
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
-
-If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#linux ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
 ### MacOS
 > ***NOTE:** There is currently no MacOS port available*
@@ -69,8 +60,6 @@ Step by step:
 8. **DONE**
    > *Please prohibit "installations from unknown sources" again **now** if you allowed it previously*
 
-If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#android ]] for further information about what data the Android app gathers, which permissions it will ask for and how it uses both.
-
 ### iOS
 > ***NOTE:** There is currently no iOS port available*
 
@@ -87,5 +76,3 @@ Therefore each gets an own unique guide on exactly that.
 
 ## the app on mobile devices
 ### Mobile versions
-
-__________________________________
