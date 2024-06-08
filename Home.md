@@ -15,7 +15,7 @@ _________________________________________
   - [[ Install MacOS CLI | [How-To]:#macos-cli ]]
   - [[ Install MacOS GUI | [How-To]:#macos-gui ]]
 
-### [[ Install on mobile | [How-To]:#android ]]
+### [[ Install on mobile | [How-To]:#on-mobile-devices]]
   - [[ Install Android | [How-To]:#android ]]
   - [[ Install iOS | [How-To]:#ios ]]
 
