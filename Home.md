@@ -8,7 +8,15 @@ _________________________________________
 ### [[ Install on Windows | [How-To]:#windows ]]
   - [[ Install Windows CLI | [How-To]:#windows-cli ]]
   - [[ Install Windows GUI | [How-To]:#windows-gui ]]
-  - [[ Install on Android | [How-To]:#android ]]
+### [[ Install on Linux | [How-To]:#linux]]
+  - [[ Install Linux CLI | [How-To]:#linux-cli ]]
+  - [[ Install Linux GUI | [How-To]:#linux-gui ]]
+### [[ Install on MacOS | [How-To]:#macos]]
+  - [[ Install MacOS CLI | [How-To]:#macos-cli ]]
+  - [[ Install MacOS GUI | [How-To]:#macos-gui ]]
+
+### [[ Install on Android | [How-To]:#android ]]
+### [[ Install on iOS | [How-To]:#ios ]]
 > ***NOTE:** This section is currently being actively worked at, please be patient*
 _________________________________________
 
