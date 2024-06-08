@@ -3,7 +3,7 @@ Welcome to the PhotoCalc wiki!
 
 ### Table of Contents  
 [Headers](#headers)
-  - [Sub Headers](#subheaders)
+  - [Sub Headers](#sub-headers)
 
 [Emphasis](#emphasis)  
 
