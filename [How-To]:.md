@@ -34,6 +34,9 @@ __________________________________
 #### [ iOS ](#ios)
 
 
+# Navigate
+## the app on desktop devices
+## the app on mobile devices
 __________________________________
 
 ## All installation guides
