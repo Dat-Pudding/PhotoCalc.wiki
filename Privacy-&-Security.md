@@ -1,6 +1,7 @@
 # Privacy
 ## In General
 Since I'm trying to keep the app small and widely compatible there are already as few and as direct class and function dependencies in the code as possible.
+
 That way I can make sure that there is as little likeliness to any data being grabbed by a third party as possible.
 
 ## Additional
