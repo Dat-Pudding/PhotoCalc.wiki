@@ -16,6 +16,6 @@ I am NOT LIABLE for ANY behaviour of ANY GIVEN FORKED VERSION. I have no control
 # Security
 As already stated in [Privacy](#privacy) there is no intended way to access anything outside the app's own directory.
 
-Additionally all input fields in all GUI-based versions are suited with input masks and explicit type declarations to mitigate potentially malicious inputs and thereby preventing this app to be utilised as a gateway into your system.
+Additionally all input fields in all GUI-based versions are **suited with input masks and using explicit type declarations** to mitigate potentially malicious inputs and thereby preventing this app to be utilized as a gateway into your system.
 
-As of right now the CLI version does not have these protections in place but gladly it will bug out and mess up the entire application anyway if you give invalid inputs.
+As of right now the **CLI version does not have these protections** in place but gladly it will bug out and mess up the entire application anyway if you give invalid inputs.
