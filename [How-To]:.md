@@ -39,7 +39,7 @@ __________________________________
 ## the app on mobile devices
 __________________________________
 
-## All installation guides
+# All installation guides
 ### Windows
 [ Windows CLI ](#windows-cli)
 
