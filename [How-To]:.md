@@ -7,13 +7,11 @@ While I try to keep the installation processes as simple as possible it sometime
 
 [ Windows GUI ](#windows-gui)
 
-__________________________________
 ## Linux
 [[ Linux CLI | #linux-cli ]]
 
 [[ Linux GUI | #linux-gui ]] 
 
-__________________________________
 ## MacOS
 [[ MacOS GUI | #macos-gui ]] 
 
@@ -23,6 +21,7 @@ __________________________________
 
 [[ iOS | #ios ]] 
 
+__________________________________
 ## Windows
 [ Windows CLI ](#windows-cli)
 
@@ -56,6 +55,19 @@ Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
+## Linux
+[[ Linux CLI | #linux-cli ]]
+
+[[ Linux GUI | #linux-gui ]] 
+
+### Linux CLI
+### Linux GUI
+
+## MacOS
+[[ MacOS CLI | #macos-cli ]] 
+
+[[ MacOS GUI | #macos-gui ]] 
+__________________________________
 # Install on mobile devices
 ## Android
 The Android version currently comes as an *.apk file. Until the full version is ready to be offered through the official Play Store it is a tiny bit more involved than just hitting `Install`.
