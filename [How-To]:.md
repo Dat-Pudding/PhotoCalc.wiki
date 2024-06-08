@@ -36,19 +36,17 @@ __________________________________
 
 # Navigate
 ## the app on desktop devices
+Due to their inherently different UI/UX the CLI and GUI versions differ in using as well. 
+Therefore each gets an own unique guide on exactly that.
+
 ### CLI versions
-#### Windows
-#### Linux
-#### MacOS
+
 
 ### GUI versions
-#### Windows
-#### Linux
-#### MacOS
+
 
 ## the app on mobile devices
-### Android
-### iOS
+
 
 __________________________________
 
