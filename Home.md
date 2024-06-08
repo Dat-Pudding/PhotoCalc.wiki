@@ -4,7 +4,7 @@ _________________________________________
 # Table Of Contents
 > unfinished
 
-## [[ Installation | How-To#how-to]]
+## [[ Installation | How-To]]
   - [ Windows CLI ]([How-To]:#how-to-install-the-windows-cli-version)
   - [ Windows GUI ](How-To#how-to-install-the-windows-gui-version)
   - [ Android ](how-to#how-to-install-the-android-version)
