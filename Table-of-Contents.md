@@ -2,7 +2,7 @@ Welcome to the PhotoCalc wiki, here is a quick overview of its content. Should i
 _________________________________________
 > unfinished
 
-[[ Installation | Installation#installation ]]
+## [[ Installation | Installation#installation ]]
   - [ Windows CLI ](Installation#how-to-install-the-windows-cli-version)
   - [ Windows GUI ](Installation#how-to-install-the-windows-gui-version)
   - [ Android ](Installation#how-to-install-the-android-version)
