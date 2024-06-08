@@ -5,10 +5,10 @@ _________________________________________
 
 # Table Of Contents
 ## [[ [How To]: | [How-To]:]]
-### [[ Install on Windows | [How-To]:#install-on-windows]]
-  - [[ Install Windows CLI | [How-To]:#how-to-install-the-windows-cli-version]]
-  - [[ Install Windows GUI | [How-To]:#how-to-install-the-windows-gui-version ]]
-  - [[ Install on Android | [How-To]:#how-to-install-the-android-version ]]
+### [[ Install on Windows | [How-To]:#install-on-windows ]]
+  - [[ Install Windows CLI | [How-To]:#windows-cli ]]
+  - [[ Install Windows GUI | [How-To]:#windows-gui ]]
+  - [[ Install on Android | [How-To]:#android ]]
 > ***NOTE:** This section is currently being actively worked at, please be patient*
 _________________________________________
 ## [[ Introduction | Introduction#introduction ]]
