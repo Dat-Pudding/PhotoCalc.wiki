@@ -7,14 +7,14 @@ While I try to keep the installation processes as simple as possible it sometime
 
 [ Windows GUI ](#windows-gui)
 
-## Linux
+## [ Linux ](#linux)
 > ***NOTE:** There is currently no linux port available*
 
 [ Linux CLI ](#linux-cli)
 
 [ Linux GUI ](#linux-gui) 
 
-## MacOS
+## [ MacOS ](#macos)
 > ***NOTE:** There is currently no MacOS port available*
 
 [[ MacOS GUI | #macos-gui ]] 
