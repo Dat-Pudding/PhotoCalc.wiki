@@ -9,7 +9,7 @@ _________________________________________
   - [[ Install Windows CLI | [How-To]:#how-to-install-the-windows-cli-version]]
   - [[ Install Windows GUI | [How-To]:#how-to-install-the-windows-gui-version ]]
   - [[ Install on Android | [How-To]:#how-to-install-the-android-version ]]
-> ***NOTE:** This section is currently being actively worked at, please be patient
+> ***NOTE:** This section is currently being actively worked at, please be patient*
 _________________________________________
 ## [[ Introduction | Introduction#introduction ]]
   - [[ General Interface | Introduction#general-interface ]]
@@ -19,5 +19,5 @@ _________________________________________
   - [[ Flat Page | Introduction#flat-page ]]
   - [[ About Page | Introduction#about-page ]]
   - [[ Camera Database | Introduction#camera-database ]]
-> ***NOTE:** This section is currently being actively worked at, please be patient
+> ***NOTE:** This section is currently being actively worked at, please be patient*
 _________________________________________
