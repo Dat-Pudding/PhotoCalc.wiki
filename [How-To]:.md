@@ -24,6 +24,10 @@ __________________________________
 [[ iOS | #ios ]] 
 
 ### Windows
+[ Windows CLI ](#windows-cli)
+
+[ Windows GUI ](#windows-gui)
+
 #### Windows CLI
 The CLI version currently comes with two different installing wizards, one being a *.exe file, the other one using the MicroSoft's install wizard with an according *.msi file.
 
