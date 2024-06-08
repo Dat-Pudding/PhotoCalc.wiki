@@ -10,9 +10,9 @@ While I try to keep the installation processes as simple as possible it sometime
 ## Linux
 > ***NOTE:** There is currently no linux port available*
 
-[[ Linux CLI | #linux-cli ]]
+[ Linux CLI ](#linux-cli)
 
-[[ Linux GUI | #linux-gui ]] 
+[ Linux GUI ](#linux-gui) 
 
 ## MacOS
 > ***NOTE:** There is currently no MacOS port available*
