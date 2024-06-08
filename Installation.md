@@ -7,3 +7,11 @@ While I try to keep the installation processes as simple as possible it sometime
 ## How to install the Windows CLI version
 
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
+
+## How to install the Windows GUI version
+
+Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
+
+## How to install the Android version
+
+Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
