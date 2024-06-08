@@ -3,7 +3,9 @@ Welcome to the PhotoCalc wiki!
 
 ### Table of Contents  
 [[ Installation | Installation#installation ]]
-  - [Sub Headers](Headers#sub-headers)
+  - [ Windows CLI ](#how-to-install-the-windows-cli-version)
+  - [ Windows GUI ](#how-to-install-the-windows-gui-version)
+  - [ Android ](#how-to-install-the-android-version)
 
 [Emphasis](#emphasis)  
 
