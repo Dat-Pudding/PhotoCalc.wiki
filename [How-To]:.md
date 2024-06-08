@@ -8,16 +8,17 @@ While I try to keep the installation processes as simple as possible it sometime
 [ Windows GUI ](#windows-gui)
 
 ### Linux
-[ Linux CLI ](#linux-cli) 
+[[ Linux CLI | #linux-cli ]]
 
-[ Linux GUI ](#linux-gui) 
+[[ Linux GUI | #linux-gui ]] 
 
 ### MacOS
+[[ MacOS GUI | #macos-gui ]] 
 
 ## Install on mobile devices
 [ Android ](#android)
 
-[ iOS ](#ios)
+[[ iOS | #ios ]] 
 
 ### Windows CLI
 The CLI version currently comes with two different installing wizards, one being a *.exe file, the other one using the MicroSoft's install wizard with an according *.msi file.
