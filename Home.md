@@ -5,7 +5,7 @@ _________________________________________
 
 # Table Of Contents
 ## [[ [How To]: | [How-To]:]]
-### [[ Install on Windows | [How-To]:#install-on-windows ]]
+### [[ Install on Windows | [How-To]:#windows ]]
   - [[ Install Windows CLI | [How-To]:#windows-cli ]]
   - [[ Install Windows GUI | [How-To]:#windows-gui ]]
   - [[ Install on Android | [How-To]:#android ]]
