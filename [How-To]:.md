@@ -32,7 +32,7 @@ __________________________________
 
 __________________________________
 
-# Installation Guides
+# All installation guides
 ## Windows
 [ Windows CLI ](#windows-cli)
 
