@@ -5,6 +5,7 @@ _________________________________________
 > unfinished
 
 ## [[ [How To]: | [How-To]:]]
+### [[ Install on Windows | [How-To]:#install-on-windows]]
   - [[ Install Windows CLI | [How-To]:#how-to-install-the-windows-cli-version]]
   - [[ Install Windows GUI | [How-To]:#how-to-install-the-windows-gui-version ]]
   - [[ Install on Android | [How-To]:#how-to-install-the-android-version ]]
