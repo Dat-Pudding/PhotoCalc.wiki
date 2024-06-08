@@ -9,7 +9,7 @@ _________________________________________
 _________________________________________
 > unfinished
 
-[[ Introduction | Introduction#introduction ]]
+## [[ Introduction | Introduction#introduction ]]
   - [[ General Interface | Introduction#general-interface ]]
   - [[ Main Page | Introduction#main-page ]]
   - [[ Exposure Time Page | Introduction#exposure-time-page ]]
