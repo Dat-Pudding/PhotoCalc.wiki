@@ -7,4 +7,4 @@ Besides that the only data any version of the app is meant to store persistently
 It doesn't need any additional permissions or elevated rights to do its job and is perfectly happy with staying in its own directory.
 
 **NO VERSION CONTAINS ANY CODE INTENDED TO EVEN ESTABLISH A NETWORK CONNECTION.** YOUR **SAVED PROFILES ARE STRICTLY STORED LOCALLY** IN WHATEVER IS THE "PERSISTENT DATA PATH" OF YOUR DEVICE. 
-UNLESS YOU DOWNLOADED A FORKED VERSION BY SOMEONE ELSE, THERE IS NO VALID COPY THAT DOES ANY NETWORKING AT ALL.
+NEITHER CAN NOR WILL I BE LIABLE TO ANY UNINTENDED BEHAVIOURS (as in "not included in my version") OF ANY GIVEN FORKED VERSION!
