@@ -36,7 +36,20 @@ __________________________________
 
 # Navigate
 ## the app on desktop devices
+### CLI versions
+#### Windows
+#### Linux
+#### MacOS
+
+### GUI versions
+#### Windows
+#### Linux
+#### MacOS
+
 ## the app on mobile devices
+### Android
+### iOS
+
 __________________________________
 
 # All installation guides
