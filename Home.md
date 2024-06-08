@@ -2,25 +2,14 @@ Welcome to the PhotoCalc wiki!
 
 
 ### Table of Contents  
-[[ Headera | Headers#Headers ]]
-  - [Sub Headers](#sub-headers)
+[[ Headers | Headers#headers ]]
+  - [Sub Headers](Headers#sub-headers)
 
 [Emphasis](#emphasis)  
 
 
-...snip...    
+egg    
 
-
-
-<a1 name="subheaders"/>
-<b Name="emphasis"/>
-
-### Headers
-Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
-
-#### Sub Headers
-Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
-
-
+<a name="Emphasis"/>
 ### Emphasis
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
