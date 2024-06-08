@@ -25,9 +25,9 @@ __________________________________
 # Install on mobile devices
 > ***NOTE:** There is currently **only** the **Android** port available*
 
-[ Android ](#android)
+### [ Android ](#android)
 
-[ iOS ](#ios)
+### [ iOS ](#ios)
 
 
 __________________________________
