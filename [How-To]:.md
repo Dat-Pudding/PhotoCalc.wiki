@@ -3,9 +3,9 @@ While I try to keep the installation processes as simple as possible it sometime
 
 ## Install on desktop computers
 ### Windows
-[[ Windows CLI | [How-To]:#Windows-CLI ]]
+[ Windows CLI ] (#windows-cli)
 
-[[ Windows GUI | [How-To]:#windows-gui ]]
+[ Windows GUI ] (#windows-gui)
 
 ### Linux
 [[ Linux CLI | #linux-cli]] 
@@ -32,7 +32,7 @@ Both work just like any setup:
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
-### **[How to]:** install the Windows GUI version
+### Windows GUI
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
