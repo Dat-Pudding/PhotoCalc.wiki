@@ -1,9 +1,12 @@
 Welcome to the PhotoCalc wiki!
 
 
-##### Table of Contents  
+### Table of Contents  
 [Headers](#headers)  
 [Emphasis](#emphasis)  
 ...snip...    
 <a name="headers"/>
-## Headers
+<b Name="emphasis"/>
+### Headers
+
+### Emphasis
