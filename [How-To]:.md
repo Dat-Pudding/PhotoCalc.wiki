@@ -3,7 +3,7 @@ While I try to keep the installation processes as simple as possible it sometime
 
 ## Install on desktop computers
 ### Windows
-[[ Windows CLI | #windows-cli ]]
+[[ Windows CLI | #Windows-CLI ]]
 
 [ Windows GUI ](#windows-gui)
 
