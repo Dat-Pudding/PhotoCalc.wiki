@@ -54,10 +54,25 @@ __________________________________
 ## on mobile devices
 > ***NOTE:** There is currently **only** the **Android** port available*
 
-### [ Android ](#android)
+### Android
+The Android version currently comes as an *.apk file. Until the full version is ready to be offered through the official Play Store it is a tiny bit more involved than just hitting `Install`.
 
-### [ iOS ](#ios)
+Step by step:
+1. Download the APK-File 
+   > *You may need to allow "Installations from unknown sources" temporarily*
+2. Open your devices file manager
+3. Navigate to your download directory
+4. Tap `[version-number].apk`
+5. Discard potential warnings
+6. Agree to potential virus-scan-prompts and let it scan
+7. Hit `Install`
+8. **DONE**
+   > *Please prohibit "installations from unknown sources" again **now** if you allowed it previously*
 
+If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#android ]] for further information about what data the Android app gathers, which permissions it will ask for and how it uses both.
+
+### iOS
+> ***NOTE:** There is currently no iOS port available*
 
 # Navigate
 ## the app on desktop devices
@@ -82,23 +97,3 @@ __________________________________
 [ Android ](#android)
 
 [ iOS ](#ios)
-
-### Android
-The Android version currently comes as an *.apk file. Until the full version is ready to be offered through the official Play Store it is a tiny bit more involved than just hitting `Install`.
-
-Step by step:
-1. Download the APK-File 
-   > *You may need to allow "Installations from unknown sources" temporarily*
-2. Open your devices file manager
-3. Navigate to your download directory
-4. Tap `[version-number].apk`
-5. Discard potential warnings
-6. Agree to potential virus-scan-prompts and let it scan
-7. Hit `Install`
-8. **DONE**
-   > *Please prohibit "installations from unknown sources" again **now** if you allowed it previously*
-
-If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#android ]] for further information about what data the Android app gathers, which permissions it will ask for and how it uses both.
-
-### iOS
-> ***NOTE:** There is currently no iOS port available*
