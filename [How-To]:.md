@@ -19,7 +19,7 @@ While I try to keep the installation processes as simple as possible it sometime
 
 [ iOS ](#ios)
 
-### **Windows CLI
+### Windows CLI
 The CLI version currently comes with two different installing wizards, one being a *.exe file, the other one using the MicroSoft's install wizard with an according *.msi file.
 
 Both work just like any setup:
