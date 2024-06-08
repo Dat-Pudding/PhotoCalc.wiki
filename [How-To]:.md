@@ -6,19 +6,40 @@ While I try to keep the installation processes as simple as possible it sometime
 
 
 ## on desktop devices
-### [ Windows ](#windows)
+### Windows
 [ Windows CLI ](#windows-cli)
 
 [ Windows GUI ](#windows-gui)
 
-### [ Linux ](#linux)
+### Windows CLI
+The CLI version currently comes with two different installing wizards, one being a *.exe file, the other one using the MicroSoft's install wizard with an according *.msi file.
+
+Both work just like any setup:
+1. Download one of the two installers 
+2. Navigate to your download directory
+3. Double-click the `[version-number].exe` or `[version-number].msi` you downloaded
+4. Follow the instructions in the setup
+5. Click `[Finish]` when the setup is done
+6. **DONE**
+
+If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
+
+### Windows GUI
+Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
+Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
+Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
+
+If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
+
+
+### Linux
 > ***NOTE:** There is currently no linux port available*
 
 [ Linux CLI ](#linux-cli)
 
 [ Linux GUI ](#linux-gui) 
 
-### [ MacOS ](#macos)
+### MacOS
 > ***NOTE:** There is currently no MacOS port available*
 
 [[ MacOS GUI | #macos-gui ]] 
@@ -50,31 +71,7 @@ Therefore each gets an own unique guide on exactly that.
 
 __________________________________
 
-# All installation guides
-## Windows
-[ Windows CLI ](#windows-cli)
 
-[ Windows GUI ](#windows-gui)
-
-### Windows CLI
-The CLI version currently comes with two different installing wizards, one being a *.exe file, the other one using the MicroSoft's install wizard with an according *.msi file.
-
-Both work just like any setup:
-1. Download one of the two installers 
-2. Navigate to your download directory
-3. Double-click the `[version-number].exe` or `[version-number].msi` you downloaded
-4. Follow the instructions in the setup
-5. Click `[Finish]` when the setup is done
-6. **DONE**
-
-If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
-
-### Windows GUI
-Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
-Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
-Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
-
-If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
 ## Linux
 [ Linux CLI ](#linux-cli)
