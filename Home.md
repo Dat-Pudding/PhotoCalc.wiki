@@ -7,7 +7,7 @@ _________________________________________
 ## [[ [How To]: | [How-To]:]]
   - [[ Install Windows CLI | [How-To]:#how-to-install-the-windows-cli-version]]
   - [[ Install Windows GUI | [How-To]:#how-to-install-the-windows-gui-version ]]
-  - [[ Install on Android | how-to#how-to-install-the-android-version ]]
+  - [[ Install on Android | [How-To]:#how-to-install-the-android-version ]]
 _________________________________________
 > unfinished
 
