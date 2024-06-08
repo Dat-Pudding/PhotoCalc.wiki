@@ -1,14 +1,15 @@
 While I try to keep the installation processes as simple as possible it sometimes may get a bit more involved than just executing the setup/installer.
 
-## [[ Install on Windows | #install-on-windows ]]
-[ Windows CLI ](#how-to-install-the-windows-cli-version)
+## Install on Windows
+[ Windows CLI ](#windows-cli)
 
-[ Windows GUI ](#how-to-install-the-windows-gui-version)
+[ Windows GUI ](#windows-gui)
 
-## [[ Install on mobile devices | #how-to-install-on-mobile-devices ]]
+## Install on mobile devices
 [ Android ](#android)
+[ iOS ](#ios)
 
-### **[How to]:** install the Windows CLI version
+### **Windows CLI
 The CLI version currently comes with two different installing wizards, one being a *.exe file, the other one using the MicroSoft's install wizard with an according *.msi file.
 
 Both work just like any setup:
