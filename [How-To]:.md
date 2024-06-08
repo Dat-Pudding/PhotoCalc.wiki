@@ -40,12 +40,12 @@ __________________________________
 __________________________________
 
 # All installation guides
-### Windows
+## Windows
 [ Windows CLI ](#windows-cli)
 
 [ Windows GUI ](#windows-gui)
 
-#### Windows CLI
+### Windows CLI
 The CLI version currently comes with two different installing wizards, one being a *.exe file, the other one using the MicroSoft's install wizard with an according *.msi file.
 
 Both work just like any setup:
@@ -58,44 +58,44 @@ Both work just like any setup:
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
-#### Windows GUI
+### Windows GUI
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
-### Linux
+## Linux
 [ Linux CLI ](#linux-cli)
 
 [ Linux GUI ](#linux-gui) 
 
-#### Linux CLI
+### Linux CLI
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#linux ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
-#### Linux GUI
+### Linux GUI
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#linux ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
-### MacOS
+## MacOS
 [[ MacOS CLI | #macos-cli ]] 
 
 [[ MacOS GUI | #macos-gui ]] 
 __________________________________
 
-### Mobile Devices
+## Mobile Devices
 [ Android ](#android)
 
 [ iOS ](#ios)
 
-#### Android
+### Android
 The Android version currently comes as an *.apk file. Until the full version is ready to be offered through the official Play Store it is a tiny bit more involved than just hitting `Install`.
 
 Step by step:
@@ -112,5 +112,5 @@ Step by step:
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#android ]] for further information about what data the Android app gathers, which permissions it will ask for and how it uses both.
 
-#### iOS
+### iOS
 > ***NOTE:** There is currently no iOS port available*
