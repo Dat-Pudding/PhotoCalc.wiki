@@ -48,7 +48,7 @@ Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
-## **[How to]:** install on mobile devices
+## Install on mobile devices
 ### Android
 The Android version currently comes as an *.apk file. Until the full version is ready to be offered through the official Play Store it is a tiny bit more involved than just hitting `Install`.
 
