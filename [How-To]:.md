@@ -60,14 +60,13 @@ If you're worried about the safety and privacy your device and data, you can che
 
 [[ Linux GUI | #linux-gui ]] 
 
-### Linux CLI
-### Linux GUI
 
 ## MacOS
 [[ MacOS CLI | #macos-cli ]] 
 
 [[ MacOS GUI | #macos-gui ]] 
 __________________________________
+
 # Install on mobile devices
 ## Android
 The Android version currently comes as an *.apk file. Until the full version is ready to be offered through the official Play Store it is a tiny bit more involved than just hitting `Install`.
