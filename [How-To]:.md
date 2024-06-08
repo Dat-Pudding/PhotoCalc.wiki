@@ -5,8 +5,8 @@ While I try to keep the installation processes as simple as possible it sometime
 
 [ Windows GUI ](#how-to-install-the-windows-gui-version)
 
-## [[ Install on mobile devices | #how-to-install-on-mobile-devices#android ]]
-[ Android ](#how-to-install-the-android-version)
+## [[ Install on mobile devices | #how-to-install-on-mobile-devices ]]
+[ Android ](#android)
 
 ### **[How to]:** install the Windows CLI version
 The CLI version currently comes with two different installing wizards, one being a *.exe file, the other one using the MicroSoft's install wizard with an according *.msi file.
