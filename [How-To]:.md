@@ -29,14 +29,14 @@ If you're worried about the safety and privacy your device and data, you can che
 
 ### Linux
 > ***NOTE:** There is currently no linux port available*
-### Linux CLI
+#### Linux CLI
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#linux ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
-### Linux GUI
+#### Linux GUI
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
@@ -77,18 +77,6 @@ __________________________________
 
 
 
-## Linux
-[ Linux CLI ](#linux-cli)
-
-[ Linux GUI ](#linux-gui) 
-
-
-
-## MacOS
-[[ MacOS CLI | #macos-cli ]] 
-
-[[ MacOS GUI | #macos-gui ]] 
-__________________________________
 
 ## Mobile Devices
 [ Android ](#android)
