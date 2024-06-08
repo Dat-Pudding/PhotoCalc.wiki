@@ -5,9 +5,9 @@ _________________________________________
 > unfinished
 
 ## [[ Installation | Installation#installation ]]
-  - [ Windows CLI ](Installation#how-to-install-the-windows-cli-version)
-  - [ Windows GUI ](Installation#how-to-install-the-windows-gui-version)
-  - [ Android ](Installation#how-to-install-the-android-version)
+  - [ Windows CLI ](how-to#how-to-install-the-windows-cli-version)
+  - [ Windows GUI ](how-to#how-to-install-the-windows-gui-version)
+  - [ Android ](how-to#how-to-install-the-android-version)
 _________________________________________
 > unfinished
 
