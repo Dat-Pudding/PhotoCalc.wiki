@@ -11,13 +11,5 @@ _________________________________________
   - [[ Install on Android | [How-To]:#android ]]
 > ***NOTE:** This section is currently being actively worked at, please be patient*
 _________________________________________
-## [[ Introduction | Introduction#introduction ]]
-  - [[ General Interface | Introduction#general-interface ]]
-  - [[ Main Page | Introduction#main-page ]]
-  - [[ Exposure Time Page | Introduction#exposure-time-page ]]
-  - [[ Field Of View Page | Introduction#field-of-view-page ]]
-  - [[ Flat Page | Introduction#flat-page ]]
-  - [[ About Page | Introduction#about-page ]]
-  - [[ Camera Database | Introduction#camera-database ]]
-> ***NOTE:** This section is currently being actively worked at, please be patient*
+
 _________________________________________
