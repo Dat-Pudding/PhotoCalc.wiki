@@ -1,34 +1,34 @@
 While I try to keep the installation processes as simple as possible it sometimes may get a bit more involved than just executing the setup/installer.
 
 
-## Install on desktop computers
-### [ Windows ](#windows)
+# Install on desktop computers
+## [ Windows ](#windows)
 [ Windows CLI ](#windows-cli)
 
 [ Windows GUI ](#windows-gui)
 
 __________________________________
-### Linux
+## Linux
 [[ Linux CLI | #linux-cli ]]
 
 [[ Linux GUI | #linux-gui ]] 
 
 __________________________________
-### MacOS
+## MacOS
 [[ MacOS GUI | #macos-gui ]] 
 
 __________________________________
-## Install on mobile devices
+# Install on mobile devices
 [ Android ](#android)
 
 [[ iOS | #ios ]] 
 
-### Windows
+## Windows
 [ Windows CLI ](#windows-cli)
 
 [ Windows GUI ](#windows-gui)
 
-#### Windows CLI
+### Windows CLI
 The CLI version currently comes with two different installing wizards, one being a *.exe file, the other one using the MicroSoft's install wizard with an according *.msi file.
 
 Both work just like any setup:
@@ -41,7 +41,7 @@ Both work just like any setup:
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
-#### Windows GUI
+### Windows GUI
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
 Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
@@ -56,8 +56,8 @@ Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#windows ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
-## Install on mobile devices
-### Android
+# Install on mobile devices
+## Android
 The Android version currently comes as an *.apk file. Until the full version is ready to be offered through the official Play Store it is a tiny bit more involved than just hitting `Install`.
 
 Step by step:
@@ -73,3 +73,5 @@ Step by step:
    > *Please prohibit "installations from unknown sources" again **now** if you allowed it previously*
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#android ]] for further information about what data the Android app gathers, which permissions it will ask for and how it uses both.
+
+## iOS
