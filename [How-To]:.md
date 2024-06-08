@@ -3,21 +3,21 @@ While I try to keep the installation processes as simple as possible it sometime
 
 ## Install on desktop computers
 ### Windows
-__________________________________
 [ Windows CLI ](#windows-cli)
 
 [ Windows GUI ](#windows-gui)
 
-### Linux
 __________________________________
+### Linux
 [[ Linux CLI | #linux-cli ]]
 
 [[ Linux GUI | #linux-gui ]] 
 
-### MacOS
 __________________________________
+### MacOS
 [[ MacOS GUI | #macos-gui ]] 
 
+__________________________________
 ## Install on mobile devices
 [ Android ](#android)
 
