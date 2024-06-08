@@ -1,5 +1,7 @@
+
 Welcome to the PhotoCalc wiki, here is a quick overview of its content. Should it not answer your question feel free to open an issue with the tag `Question`.
 _________________________________________
+# Table Of Contents
 > unfinished
 
 ## [[ Installation | Installation#installation ]]
