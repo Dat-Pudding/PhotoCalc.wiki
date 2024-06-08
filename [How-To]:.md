@@ -4,7 +4,6 @@ Here you can find out how to do x or y.
 # Install
 While I try to keep the installation processes as simple as possible it sometimes may get a bit more involved than just executing the setup/installer.
 
-
 ## on desktop devices
 ### Windows
 #### Windows CLI
@@ -30,10 +29,19 @@ If you're worried about the safety and privacy your device and data, you can che
 
 ### Linux
 > ***NOTE:** There is currently no linux port available*
+### Linux CLI
+Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
+Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
+Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 
-[ Linux CLI ](#linux-cli)
+If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#linux ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
-[ Linux GUI ](#linux-gui) 
+### Linux GUI
+Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
+Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
+Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
+
+If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#linux ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
 ### MacOS
 > ***NOTE:** There is currently no MacOS port available*
@@ -74,19 +82,7 @@ __________________________________
 
 [ Linux GUI ](#linux-gui) 
 
-### Linux CLI
-Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
-Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
-Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
 
-If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#linux ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
-
-### Linux GUI
-Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
-Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.Ipsum ipsum ipsum ipsum.
-Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum. Ipsum ipsum ipsum ipsum.
-
-If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#linux ]] for further information about what data the Windows app gathers, which permissions it will ask for and how it uses both.
 
 ## MacOS
 [[ MacOS CLI | #macos-cli ]] 
