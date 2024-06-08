@@ -1,12 +1,14 @@
 While I try to keep the installation processes as simple as possible it sometimes may get a bit more involved than just executing the setup/installer.
 
-## Install on Windows
+
+## Install on desktop computers
 [ Windows CLI ](#windows-cli)
 
 [ Windows GUI ](#windows-gui)
 
 ## Install on mobile devices
 [ Android ](#android)
+
 [ iOS ](#ios)
 
 ### **Windows CLI
