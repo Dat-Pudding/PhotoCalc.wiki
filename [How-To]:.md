@@ -24,7 +24,7 @@ While I try to keep the installation processes as simple as possible it sometime
 __________________________________
 # Install on mobile devices
 > ***NOTE:** There is currently **only** the **Android** port available*
-## [ Android ](#android)
+
 [ Android ](#android)
 
 [ iOS ](#ios)
@@ -105,5 +105,5 @@ Step by step:
 
 If you're worried about the safety and privacy your device and data, you can check out [[ Privacy & Security | Privacy-&-Security#android ]] for further information about what data the Android app gathers, which permissions it will ask for and how it uses both.
 
-## iOS
+### iOS
 > ***NOTE:** There is currently no iOS port available*
